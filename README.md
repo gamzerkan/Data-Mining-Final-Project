@@ -6,6 +6,11 @@ A Portuguese bank phones clients to sell a term deposit; about 11% say yes. We r
 before anyone dials, and measure how much the leaky `duration` column (call length, known only
 after the call) inflates model performance.
 
+## Report and presentation
+
+- **[Read the report](report/README.md#report)** (12 pages, opens on GitHub) · [Download the PDF](https://github.com/gamzerkan/Data-Mining-Final-Project/raw/main/report/Bank_Marketing_Report.pdf)
+- **[View the presentation](report/README.md#presentation)** (18 slides, opens on GitHub) · [Download the PDF](https://github.com/gamzerkan/Data-Mining-Final-Project/raw/main/report/Bank_Marketing_Presentation.pdf)
+
 ## Layout
 
 | Path | What |
@@ -18,6 +23,7 @@ after the call) inflates model performance.
 | `figures/` | figures as PNG |
 | `report/Bank_Marketing_Report.docx` / `.pdf` | written report (12 pages) |
 | `report/Bank_Marketing_Presentation.pptx` / `.pdf` | final presentation (18 slides) |
+| [`report/README.md`](report/README.md) | the report and the slides, readable on GitHub |
 | `report/results_summary.md` | all key numbers on one page |
 | `scripts/build_report.js`, `scripts/build_deck.js` | generate the report and the slides |
 
