@@ -1,0 +1,9 @@
+rule,clients,yes_rate
+nr.employed <= 5087.6 AND contacted before AND poutcome != failure,215,0.7116279069767442
+nr.employed <= 5087.6 AND contacted before AND poutcome == failure,27,0.5555555555555556
+nr.employed <= 5087.6 AND never contacted before AND contact != telephone,606,0.4141914191419142
+nr.employed <= 5087.6 AND never contacted before AND contact == telephone,127,0.2440944881889764
+nr.employed > 5087.6 AND euribor3m <= 3.19 AND euribor3m > 1.35,605,0.20991735537190082
+nr.employed > 5087.6 AND euribor3m <= 3.19 AND euribor3m <= 1.35,1090,0.0926605504587156
+nr.employed > 5087.6 AND euribor3m > 3.19 AND nr.employed > 5193.4,3978,0.049270990447461034
+nr.employed > 5087.6 AND euribor3m > 3.19 AND nr.employed <= 5193.4,1588,0.03400503778337532

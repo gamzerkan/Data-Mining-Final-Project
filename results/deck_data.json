@@ -1,0 +1,443 @@
+{
+ "n_calls": 41176,
+ "yes_rate": 0.11266271614532737,
+ "duplicates_removed": 12,
+ "n_test": 8236,
+ "test_yes_rate": 0.11267605633802817,
+ "duration_bins": {
+  "labels": [
+   "0–60",
+   "60–120",
+   "120–180",
+   "180–240",
+   "240–300",
+   "300–400",
+   "400–500",
+   "500–700",
+   "700–1000",
+   "1000–5000"
+  ],
+  "yes_rate": [
+   0.0002,
+   0.0189,
+   0.0506,
+   0.0892,
+   0.1194,
+   0.1437,
+   0.1977,
+   0.3186,
+   0.4934,
+   0.5931
+  ]
+ },
+ "results": [
+  {
+   "Scenario": "With duration",
+   "Model": "Logistic Regression",
+   "PR-AUC": 0.5916027808089078,
+   "ROC-AUC": 0.9401888046637602,
+   "Recall": 0.9073275862068966,
+   "Precision": 0.4502673796791444,
+   "F1": 0.6018584703359543,
+   "Accuracy": 0.8647401651287032,
+   "PR-AUC 95% CI": "0.560–0.630"
+  },
+  {
+   "Scenario": "With duration",
+   "Model": "Decision Tree",
+   "PR-AUC": 0.6344533312554217,
+   "ROC-AUC": 0.9427987957222128,
+   "Recall": 0.9364224137931034,
+   "Precision": 0.4204160619254959,
+   "F1": 0.5803005008347245,
+   "Accuracy": 0.847377367654201,
+   "PR-AUC 95% CI": "0.602–0.670"
+  },
+  {
+   "Scenario": "With duration",
+   "Model": "Random Forest",
+   "PR-AUC": 0.6658905885386601,
+   "ROC-AUC": 0.9492866520865184,
+   "Recall": 0.8943965517241379,
+   "Precision": 0.4967085577498504,
+   "F1": 0.6387071950750288,
+   "Accuracy": 0.8859883438562409,
+   "PR-AUC 95% CI": "0.636–0.697"
+  },
+  {
+   "Scenario": "Without duration",
+   "Model": "Logistic Regression",
+   "PR-AUC": 0.44597663504827,
+   "ROC-AUC": 0.8001371754855331,
+   "Recall": 0.6454741379310345,
+   "Precision": 0.3593281343731254,
+   "F1": 0.4616570327552986,
+   "Accuracy": 0.830378824672171,
+   "PR-AUC 95% CI": "0.411–0.483"
+  },
+  {
+   "Scenario": "Without duration",
+   "Model": "Decision Tree",
+   "PR-AUC": 0.4702661188439955,
+   "ROC-AUC": 0.8007721816431685,
+   "Recall": 0.6584051724137931,
+   "Precision": 0.3698547215496368,
+   "F1": 0.4736434108527131,
+   "Accuracy": 0.8351141330743079,
+   "PR-AUC 95% CI": "0.435–0.506"
+  },
+  {
+   "Scenario": "Without duration",
+   "Model": "Random Forest",
+   "PR-AUC": 0.4845549553701981,
+   "ROC-AUC": 0.8136067081658268,
+   "Recall": 0.6325431034482759,
+   "Precision": 0.4269090909090909,
+   "F1": 0.5097698653929656,
+   "Accuracy": 0.8629188926663429,
+   "PR-AUC 95% CI": "0.450–0.520"
+  }
+ ],
+ "gains": [
+  {
+   "part": 1,
+   "yes_rate": 0.5279126213592233,
+   "lift": 4.6852245145631075,
+   "cum_share_of_buyers": 0.46875
+  },
+  {
+   "part": 2,
+   "yes_rate": 0.2148058252427184,
+   "lift": 1.9064016990291264,
+   "cum_share_of_buyers": 0.6594827586206896
+  },
+  {
+   "part": 3,
+   "yes_rate": 0.0935601458080194,
+   "lift": 0.8303462940461726,
+   "cum_share_of_buyers": 0.7424568965517241
+  },
+  {
+   "part": 4,
+   "yes_rate": 0.0521844660194174,
+   "lift": 0.4631371359223301,
+   "cum_share_of_buyers": 0.7887931034482759
+  },
+  {
+   "part": 5,
+   "yes_rate": 0.0595382746051032,
+   "lift": 0.5284021871202916,
+   "cum_share_of_buyers": 0.8415948275862069
+  },
+  {
+   "part": 6,
+   "yes_rate": 0.0485436893203883,
+   "lift": 0.4308252427184466,
+   "cum_share_of_buyers": 0.884698275862069
+  },
+  {
+   "part": 7,
+   "yes_rate": 0.0339805825242718,
+   "lift": 0.3015776699029126,
+   "cum_share_of_buyers": 0.9148706896551724
+  },
+  {
+   "part": 8,
+   "yes_rate": 0.0340218712029161,
+   "lift": 0.3019441069258809,
+   "cum_share_of_buyers": 0.945043103448276
+  },
+  {
+   "part": 9,
+   "yes_rate": 0.0254854368932038,
+   "lift": 0.2261832524271844,
+   "cum_share_of_buyers": 0.9676724137931034
+  },
+  {
+   "part": 10,
+   "yes_rate": 0.0364520048602673,
+   "lift": 0.3235115431348724,
+   "cum_share_of_buyers": 1.0
+  }
+ ],
+ "curve": [
+  {
+   "k": 1,
+   "feature": "pdays",
+   "pr_auc": 0.2318237701585968
+  },
+  {
+   "k": 2,
+   "feature": "contact",
+   "pr_auc": 0.254207777108959
+  },
+  {
+   "k": 3,
+   "feature": "poutcome",
+   "pr_auc": 0.2707576640156429
+  },
+  {
+   "k": 4,
+   "feature": "nr.employed",
+   "pr_auc": 0.4181333627540848
+  },
+  {
+   "k": 5,
+   "feature": "euribor3m",
+   "pr_auc": 0.4522275470846137
+  },
+  {
+   "k": 6,
+   "feature": "emp.var.rate",
+   "pr_auc": 0.4523740148439383
+  },
+  {
+   "k": 7,
+   "feature": "campaign",
+   "pr_auc": 0.4601002529139835
+  },
+  {
+   "k": 8,
+   "feature": "day_of_week",
+   "pr_auc": 0.4625468909462291
+  },
+  {
+   "k": 9,
+   "feature": "month",
+   "pr_auc": 0.468411001611168
+  },
+  {
+   "k": 10,
+   "feature": "default",
+   "pr_auc": 0.4689319381566706
+  },
+  {
+   "k": 11,
+   "feature": "cons.price.idx",
+   "pr_auc": 0.4700485580484231
+  },
+  {
+   "k": 12,
+   "feature": "loan",
+   "pr_auc": 0.469052532250456
+  },
+  {
+   "k": 13,
+   "feature": "marital",
+   "pr_auc": 0.4688374281786654
+  },
+  {
+   "k": 14,
+   "feature": "cons.conf.idx",
+   "pr_auc": 0.4683580647372721
+  },
+  {
+   "k": 15,
+   "feature": "previous",
+   "pr_auc": 0.4686814166494201
+  },
+  {
+   "k": 16,
+   "feature": "age",
+   "pr_auc": 0.4698492032082987
+  },
+  {
+   "k": 17,
+   "feature": "education",
+   "pr_auc": 0.4696579143860696
+  },
+  {
+   "k": 18,
+   "feature": "housing",
+   "pr_auc": 0.4691728483340863
+  },
+  {
+   "k": 19,
+   "feature": "job",
+   "pr_auc": 0.4671250900568068
+  }
+ ],
+ "k_selected": 7,
+ "selected": [
+  "pdays",
+  "contact",
+  "poutcome",
+  "nr.employed",
+  "euribor3m",
+  "emp.var.rate",
+  "campaign"
+ ],
+ "selection_test": [
+  {
+   "Model": "Logistic Regression",
+   "PR-AUC all 19": 0.44597663504827,
+   "PR-AUC top 7": 0.4397986994511113,
+   "ROC-AUC all 19": 0.8001371754855331,
+   "ROC-AUC top 7": 0.7872315766377895
+  },
+  {
+   "Model": "Decision Tree",
+   "PR-AUC all 19": 0.4702661188439955,
+   "PR-AUC top 7": 0.4676746357955022,
+   "ROC-AUC all 19": 0.8007721816431685,
+   "ROC-AUC top 7": 0.8117961333116281
+  },
+  {
+   "Model": "Random Forest",
+   "PR-AUC all 19": 0.4845549553701981,
+   "PR-AUC top 7": 0.4761171922551369,
+   "ROC-AUC all 19": 0.8136067081658268,
+   "ROC-AUC top 7": 0.8102984536313534
+  }
+ ],
+ "rules": [
+  {
+   "rule": "nr.employed <= 5087.6 AND contacted before AND poutcome != failure",
+   "clients": 215,
+   "yes_rate": 0.7116279069767442
+  },
+  {
+   "rule": "nr.employed <= 5087.6 AND contacted before AND poutcome == failure",
+   "clients": 27,
+   "yes_rate": 0.5555555555555556
+  },
+  {
+   "rule": "nr.employed <= 5087.6 AND never contacted before AND contact != telephone",
+   "clients": 606,
+   "yes_rate": 0.4141914191419142
+  },
+  {
+   "rule": "nr.employed <= 5087.6 AND never contacted before AND contact == telephone",
+   "clients": 127,
+   "yes_rate": 0.2440944881889764
+  },
+  {
+   "rule": "nr.employed > 5087.6 AND euribor3m <= 3.19 AND euribor3m > 1.35",
+   "clients": 605,
+   "yes_rate": 0.2099173553719008
+  },
+  {
+   "rule": "nr.employed > 5087.6 AND euribor3m <= 3.19 AND euribor3m <= 1.35",
+   "clients": 1090,
+   "yes_rate": 0.0926605504587156
+  },
+  {
+   "rule": "nr.employed > 5087.6 AND euribor3m > 3.19 AND nr.employed > 5193.4",
+   "clients": 3978,
+   "yes_rate": 0.049270990447461
+  },
+  {
+   "rule": "nr.employed > 5087.6 AND euribor3m > 3.19 AND nr.employed <= 5193.4",
+   "clients": 1588,
+   "yes_rate": 0.0340050377833753
+  }
+ ],
+ "temporal": [
+  {
+   "Model": "Logistic Regression",
+   "ROC-AUC random split": 0.8001371754855331,
+   "ROC-AUC newest 20%": 0.6980734040282803,
+   "PR-AUC newest 20%": 0.5026052420593887,
+   "Base rate newest 20%": 0.3082807187955318
+  },
+  {
+   "Model": "Decision Tree",
+   "ROC-AUC random split": 0.8007721816431685,
+   "ROC-AUC newest 20%": 0.5793925452773488,
+   "PR-AUC newest 20%": 0.4150161042304165,
+   "Base rate newest 20%": 0.3082807187955318
+  },
+  {
+   "Model": "Random Forest",
+   "ROC-AUC random split": 0.8136067081658268,
+   "ROC-AUC newest 20%": 0.7254831993207179,
+   "PR-AUC newest 20%": 0.5185141341355364,
+   "Base rate newest 20%": 0.3082807187955318
+  }
+ ],
+ "importance_precall": {
+  "euribor3m": 0.042,
+  "nr.employed": 0.0394,
+  "emp.var.rate": 0.0367,
+  "pdays": 0.0347,
+  "contact": 0.0278,
+  "poutcome": 0.0151,
+  "month": 0.0123,
+  "day_of_week": 0.0088,
+  "cons.price.idx": 0.0084,
+  "campaign": 0.0082,
+  "cons.conf.idx": 0.0061,
+  "default": 0.0052,
+  "age": 0.0026,
+  "education": 0.0026,
+  "job": 0.0014,
+  "previous": 0.0009,
+  "loan": 0.0001,
+  "marital": -0.0001,
+  "housing": -0.0008
+ },
+ "duration_importance": 0.2944312454303658,
+ "others_importance_sum_leaky": 0.20731117779657549,
+ "class_weights": [
+  {
+   "Model": "Logistic Regression",
+   "Class weights": "balanced",
+   "PR-AUC": 0.44597663504827,
+   "ROC-AUC": 0.8001371754855331,
+   "Recall": 0.6454741379310345,
+   "Precision": 0.3593281343731254,
+   "F1": 0.4616570327552986,
+   "Accuracy": 0.830378824672171
+  },
+  {
+   "Model": "Logistic Regression",
+   "Class weights": "none",
+   "PR-AUC": 0.4535663238528544,
+   "ROC-AUC": 0.8004878186163487,
+   "Recall": 0.2112068965517241,
+   "Precision": 0.6468646864686468,
+   "F1": 0.3184402924451665,
+   "Accuracy": 0.8981301602719767
+  },
+  {
+   "Model": "Decision Tree",
+   "Class weights": "balanced",
+   "PR-AUC": 0.4702661188439955,
+   "ROC-AUC": 0.8007721816431685,
+   "Recall": 0.6584051724137931,
+   "Precision": 0.3698547215496368,
+   "F1": 0.4736434108527131,
+   "Accuracy": 0.8351141330743079
+  },
+  {
+   "Model": "Decision Tree",
+   "Class weights": "none",
+   "PR-AUC": 0.4702193966069929,
+   "ROC-AUC": 0.7986659636109699,
+   "Recall": 0.2349137931034483,
+   "Precision": 0.6687116564417178,
+   "F1": 0.3476874003189792,
+   "Accuracy": 0.9006799417192812
+  },
+  {
+   "Model": "Random Forest",
+   "Class weights": "balanced",
+   "PR-AUC": 0.4845549553701981,
+   "ROC-AUC": 0.8136067081658268,
+   "Recall": 0.6325431034482759,
+   "Precision": 0.4269090909090909,
+   "F1": 0.5097698653929656,
+   "Accuracy": 0.8629188926663429
+  },
+  {
+   "Model": "Random Forest",
+   "Class weights": "none",
+   "PR-AUC": 0.4836658148941982,
+   "ROC-AUC": 0.8113630639780683,
+   "Recall": 0.2252155172413793,
+   "Precision": 0.6572327044025157,
+   "F1": 0.3354735152487961,
+   "Accuracy": 0.8994657600777076
+  }
+ ]
+}

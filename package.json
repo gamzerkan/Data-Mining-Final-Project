@@ -1,0 +1,17 @@
+{
+  "name": "data-mining",
+  "version": "1.0.0",
+  "description": "Bank Marketing: classification and data-leakage analysis. Data Mining group project, 2026–2027.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "docx": "^9.21.0",
+    "pptxgenjs": "^4.0.1"
+  }
+}
